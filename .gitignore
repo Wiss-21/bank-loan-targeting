@@ -1,0 +1,9 @@
+data/raw/
+data/processed/
+.DS_Store
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+_archive_scripts/
+notebooks/learning/

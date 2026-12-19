@@ -1,0 +1,7 @@
+duckdb
+matplotlib
+mcp<2
+pandas
+scikit-learn
+scipy
+statsmodels

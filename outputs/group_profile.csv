@@ -1,0 +1,3 @@
+group,accounts,median_balance,median_money_in_per_month,median_months_of_history,median_age,share_in_prague,share_with_card,borrowers
+G1 most active,2653,41660.39,20679.35,14.0,38.0,0.13,0.08,626
+G2 least active,1846,21219.55,5292.78,14.0,52.0,0.11,0.0,56

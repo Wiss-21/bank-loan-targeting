@@ -1,0 +1,270 @@
+{
+  "accounts_total": 4500,
+  "accounts_kept": 4499,
+  "accounts_dropped_short_history": 1,
+  "negative_avg_balance_accounts": 0,
+  "silhouette": {
+    "2": 0.477,
+    "3": 0.489,
+    "4": 0.351,
+    "5": 0.36,
+    "6": 0.358,
+    "7": 0.378,
+    "8": 0.367
+  },
+  "best_k": 2,
+  "highest_scoring_k": 3,
+  "comparison_k": 3,
+  "seed_ari_min": 1.0,
+  "resample_ari": {
+    "min": 0.98,
+    "p10": 0.98,
+    "median": 0.99,
+    "share_below_0_7": 0.0
+  },
+  "draws_target_range": [
+    2017,
+    2061
+  ],
+  "draws_agreement_min": 0.88,
+  "loans_total": 682,
+  "loans_mature": 524,
+  "bad_mature": 72,
+  "repayment": [
+    {
+      "group": "G1 most active",
+      "loans": 484,
+      "bad_loans": 65,
+      "bad_rate": 0.134,
+      "range_low": 0.107,
+      "range_high": 0.168,
+      "gap_vs_rest_of_bank": -0.041,
+      "gap_range_low": -0.162,
+      "gap_range_high": 0.081
+    },
+    {
+      "group": "G2 least active",
+      "loans": 40,
+      "bad_loans": 7,
+      "bad_rate": 0.175,
+      "range_low": 0.087,
+      "range_high": 0.32,
+      "gap_vs_rest_of_bank": 0.041,
+      "gap_range_low": -0.081,
+      "gap_range_high": 0.162
+    }
+  ],
+  "p_value": 0.47,
+  "activity_vs_repayment": [
+    {
+      "money in per month": "lowest third",
+      "loans": 175,
+      "bad_loans": 31,
+      "bad_rate": 0.177,
+      "range_low": 0.128,
+      "range_high": 0.24
+    },
+    {
+      "money in per month": "middle third",
+      "loans": 174,
+      "bad_loans": 20,
+      "bad_rate": 0.115,
+      "range_low": 0.076,
+      "range_high": 0.171
+    },
+    {
+      "money in per month": "highest third",
+      "loans": 175,
+      "bad_loans": 21,
+      "bad_rate": 0.12,
+      "range_low": 0.08,
+      "range_high": 0.176
+    }
+  ],
+  "loan_models": {
+    "bad: B or D|log_amount": [
+      2.8186118369639717,
+      1.847243627037684,
+      4.300771469009564,
+      1.5356683015193124e-06
+    ],
+    "bad: B or D|log_balance": [
+      0.5164723855187325,
+      0.3953949463949387,
+      0.6746260351465755,
+      1.2486520393952482e-06
+    ],
+    "bad: B or D|log_duration": [
+      0.6002291334485556,
+      0.4142587864642493,
+      0.8696858688632687,
+      0.006977016338953989
+    ],
+    "bad: B or D|years_since_1993": [
+      0.9565480770040342,
+      0.734790649536491,
+      1.245231174617276,
+      0.7413028526521588
+    ],
+    "B: finished unpaid|log_amount": [
+      2.4173823755605124,
+      1.2893094114614518,
+      4.532455512790076,
+      0.005917982813672349
+    ],
+    "B: finished unpaid|log_balance": [
+      0.6488269329962006,
+      0.46402922376585526,
+      0.9072195616577738,
+      0.011429876778670363
+    ],
+    "B: finished unpaid|log_duration": [
+      0.3409856872574693,
+      0.19684135397946478,
+      0.5906850189954419,
+      0.0001240457724574478
+    ],
+    "B: finished unpaid|years_since_1993": [
+      0.4799522357270697,
+      0.3268600482526275,
+      0.7047485607704915,
+      0.0001802262624953897
+    ],
+    "D: in arrears|log_amount": [
+      2.7315805395256896,
+      1.595993710245572,
+      4.675163940819898,
+      0.0002473068926121572
+    ],
+    "D: in arrears|log_balance": [
+      0.5073377546831213,
+      0.35775217091098854,
+      0.7194690018832951,
+      0.00014055685497950263
+    ],
+    "D: in arrears|log_duration": [
+      1.2893734517554818,
+      0.7263303432973156,
+      2.2888812417565836,
+      0.38540736618052207
+    ],
+    "D: in arrears|years_since_1993": [
+      1.952127551459212,
+      1.2614424239377575,
+      3.020987644660167,
+      0.0026782200881776195
+    ]
+  },
+  "model_events": 72,
+  "size_vs_balance": [
+    {
+      "loan length": "12-24 month loans",
+      "loan size vs client balance": "low",
+      "loan amount / balance": "0.2 to 1.2",
+      "loans": 71,
+      "bad_loans": 4,
+      "bad_rate": 0.056,
+      "range_low": 0.022,
+      "range_high": 0.136
+    },
+    {
+      "loan length": "12-24 month loans",
+      "loan size vs client balance": "middle",
+      "loan amount / balance": "1.2 to 1.9",
+      "loans": 71,
+      "bad_loans": 10,
+      "bad_rate": 0.141,
+      "range_low": 0.078,
+      "range_high": 0.24
+    },
+    {
+      "loan length": "12-24 month loans",
+      "loan size vs client balance": "high",
+      "loan amount / balance": "1.9 to 12.7",
+      "loans": 71,
+      "bad_loans": 13,
+      "bad_rate": 0.183,
+      "range_low": 0.11,
+      "range_high": 0.288
+    },
+    {
+      "loan length": "36-60 month loans",
+      "loan size vs client balance": "low",
+      "loan amount / balance": "0.3 to 3.1",
+      "loans": 104,
+      "bad_loans": 5,
+      "bad_rate": 0.048,
+      "range_low": 0.021,
+      "range_high": 0.108
+    },
+    {
+      "loan length": "36-60 month loans",
+      "loan size vs client balance": "middle",
+      "loan amount / balance": "3.1 to 5.5",
+      "loans": 103,
+      "bad_loans": 11,
+      "bad_rate": 0.107,
+      "range_low": 0.061,
+      "range_high": 0.181
+    },
+    {
+      "loan length": "36-60 month loans",
+      "loan size vs client balance": "high",
+      "loan amount / balance": "5.5 to 66.9",
+      "loans": 104,
+      "bad_loans": 29,
+      "bad_rate": 0.279,
+      "range_low": 0.202,
+      "range_high": 0.372
+    }
+  ],
+  "interaction_p": 0.3,
+  "aic": {
+    "amount only": 404.6,
+    "balance only": 407.2,
+    "amount + balance (2 terms)": 379.8,
+    "amount / balance ratio (1 term)": 380.7
+  },
+  "sensitivity": {
+    "all loans to 1997": {
+      "loans": 524,
+      "bad_loans": 72,
+      "amount OR": "2.82 (1.85 to 4.30)",
+      "balance OR": "0.52 (0.40 to 0.67)"
+    },
+    "loans to 1996 only": {
+      "loans": 328,
+      "bad_loans": 46,
+      "amount OR": "2.42 (1.47 to 3.98)",
+      "balance OR": "0.48 (0.34 to 0.67)"
+    },
+    "without 60-month loans": {
+      "loans": 416,
+      "bad_loans": 56,
+      "amount OR": "2.53 (1.62 to 3.95)",
+      "balance OR": "0.50 (0.36 to 0.67)"
+    },
+    "to 1996 and without 60-month": {
+      "loans": 263,
+      "bad_loans": 38,
+      "amount OR": "2.36 (1.40 to 3.99)",
+      "balance OR": "0.44 (0.30 to 0.64)"
+    }
+  },
+  "auc_time_split": {
+    "amount + balance + length": 0.69,
+    "amount + length": 0.64,
+    "balance only": 0.61,
+    "length only": 0.52
+  },
+  "time_split_sizes": [
+    211,
+    30,
+    313,
+    42
+  ],
+  "targets": {
+    "G1 most active": 2027
+  },
+  "target_accounts_without_loan": 2027
+}
